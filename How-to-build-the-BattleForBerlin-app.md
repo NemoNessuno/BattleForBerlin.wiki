@@ -17,3 +17,5 @@ We only concentration on the election held in 2017 so we will only give our step
   1. Download the data from [daten.berlin.de](https://daten.berlin.de/datensaetze/geometrien-der-wahlbezirke-f%C3%BCr-die-bundestagswahl-berlin-2017)
   2. Import the shape data via. 
      `shp2pgsql -s 25833 -W "latin1" RBS_OD_UWB.shp [tablename] | psql -h localhost -U postgres -d [db_name]`
+     **Please note that you have to do this either in interactive mode or via docker exec if you run PostGIS in docker like we did**
+  3. We also split up the shapes into what we call urn
