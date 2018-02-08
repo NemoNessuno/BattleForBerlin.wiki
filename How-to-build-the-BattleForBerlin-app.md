@@ -7,4 +7,6 @@ The setup of the BattleForBerlin app consists of (the usual) three parts of a da
   3. A UserInterface. In this case [Vue.js](https://v1.vuejs.org/)
 
 ## Setup the database
-We went with an unmodified [docker image](https://hub.docker.com/r/mdillon/postgis/) that contains an installation of PostgreSQL and the necessary PostGIS extensions. So setting it up was as simple as following the instructions on the [docker hub page](https://hub.docker.com/r/mdillon/postgis/).
+We went with an unmodified [docker image](https://hub.docker.com/r/mdillon/postgis/) that contains an installation of PostgreSQL and the necessary PostGIS extensions. So setting it up was as simple as following the instructions on the [docker hub page](https://hub.docker.com/r/mdillon/postgis/). Which consisted of installing docker (if you don't know how to do that please follow the instructions [here](https://docs.docker.com/)) and then calling:
+`docker run --name [your name] -e POSTGRES_PASSWORD=[password] -d mdillon/postgis`
+for further instructions please refer to the given link.
