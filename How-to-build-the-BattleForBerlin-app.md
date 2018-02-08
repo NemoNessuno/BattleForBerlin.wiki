@@ -7,6 +7,13 @@ The setup of the BattleForBerlin app consists of (the usual) three parts of a da
   3. A UserInterface. In this case [Vue.js](https://v1.vuejs.org/)
 
 ## Setup the database
-We went with an unmodified [docker image](https://hub.docker.com/r/mdillon/postgis/) that contains an installation of PostgreSQL and the necessary PostGIS extensions. So setting it up was as simple as following the instructions on the [docker hub page](https://hub.docker.com/r/mdillon/postgis/). Which consisted of installing docker (if you don't know how to do that please follow the instructions [here](https://docs.docker.com/)) and then calling:
-`docker run --name [your name] -e POSTGRES_PASSWORD=[password] -d mdillon/postgis`
-for further instructions please refer to the given link.
+We went with an unmodified [docker image](https://hub.docker.com/r/mdillon/postgis/) that contains an installation of PostgreSQL and the necessary PostGIS extensions. So setting it up was as simple as following the instructions on the [docker hub page](https://hub.docker.com/r/mdillon/postgis/). Which consisted of installing docker (if you don't know how to do that please follow the instructions [here](https://docs.docker.com/)) and then casome-postgislling: `docker run --name [your name] -e POSTGRES_PASSWORD=[password] -d mdillon/postgis`
+for further instructions please refer to the given link. Afterwards you can either use the psql command or use [pgAdmin](https://hub.docker.com/r/dpage/pgadmin4/) to manage your database(s).
+
+### Filling the database
+**Please Note that we found a GitHub repository which contains a lot of voting data. You can find it [here](https://github.com/okfde/wahldaten) (It's mainly german though)**
+
+We only concentration on the election held in 2017 so we will only give our steps for that year:
+  1. Download the data from [daten.berlin.de](https://daten.berlin.de/datensaetze/geometrien-der-wahlbezirke-f%C3%BCr-die-bundestagswahl-berlin-2017)
+  2. Import the shape data via. 
+     `shp2pgsql -s 25833 -W "latin1" RBS_OD_UWB.shp [tablename] | psql -h localhost -U postgres -d [db_name]`
