@@ -28,7 +28,7 @@ Webpack is a popular tool to build web applications. It comes with a development
 The development server can be started with
 ```bash
 cd frontend
-yarn dev # or nnpm run dev
+yarn dev # or npm run dev
 ```
 
 It also comes with a minifier, that compresses the javascript and style files as much as possible.
@@ -36,4 +36,9 @@ The build process can be simply called by
 ```bash
 yarn build
 ```
+
+As map library we use [Leaflet](http://leafletjs.com/). It is able to understand [GeoJSON](https://tools.ietf.org/html/rfc7946).
+The backend provides the GeoJSON that is enriched with election results. 
+There are the voting districts *(Wahlkreise)* and the actual letter districts. 
+As usually a letter district *(Briefwahlbezirk)* overlaps three ballot box districts *(Urnenwahlbezirk)* we decided to merge them. This makes a lot of things simpler, but we loose a bit of granularity.
 
