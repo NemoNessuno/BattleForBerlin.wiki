@@ -42,3 +42,13 @@ The backend provides the GeoJSON that is enriched with election results.
 There are the voting districts *(Wahlkreise)* and the actual letter districts. 
 As usually a letter district *(Briefwahlbezirk)* overlaps three ballot box districts *(Urnenwahlbezirk)* we decided to merge them. This makes a lot of things simpler, but we loose a bit of granularity.
 
+Leaflet has the concept of layers (how suprising) - we added three layers
+* Wahlkreise
+* Wahlbezirke
+* Animation
+The animation layers purpose is to demonstrate how the gerrymandering algorithm in the backend works.
+The backend is able to provide intermediate steps before it has actually finished its computation.
+The frontend picks them up and shows every half second the next step. (Usually one computation takes about 4 to 5 seconds, outputting roughly 60-80 steps. So usually the frontend is still rendering after all steps have been downloaded to the frontend).
+
+Literally everything that does not directly involve the map is implemented in a vue-ish way. 
+The [Vue-Router](https://router.vuejs.org/) decides which component to show and most buttons are just router links, allowing the user to switch to a new component.
