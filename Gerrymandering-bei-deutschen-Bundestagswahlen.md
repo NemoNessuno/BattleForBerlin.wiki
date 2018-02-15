@@ -7,6 +7,7 @@ Als Gerrymandering bezeichnet man den Vorgang einer politischen Gruppierung sich
 Angenommen mein Bezirk besteht aus 5 Wahlkreisen und ich muss 3 von diesen gewinnen um Senator zu werden, dann reicht es mir, wenn ich in diesen Wahlkreisen 50,1% der Stimmen auf mich vereine. Wenn ich nun Einfluss auf die Form dieser Wahlkreise nehmen kann, dann wähle ich die Grezen so, dass ich meine Gegner in den zwei Kreisen sammele und meine Anhänger in den verbliebenen drei. Je nach Größe dieser Wahlbezirke würden es reichen, dass nur drei Leute für mich Stimmen, obwohl das dann wohl doch ein wenig auffällig wäre.
 
 Die beiden Hauptstrategien sind daher:
+
 **Zerstreuung**
 * (Mischung der Wählerschaften) Wahlkreise werden so eingeteilt, daß die Opposition den Wahlkreis nicht gewinnen kann und die oppositionellen Stimmen verfallen,
 **Hochburgbildung**:
