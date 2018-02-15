@@ -17,7 +17,15 @@ Mann kann beim Gerrymandering prinzipiell in zwei Hauptstrategien unterscheiden:
 Da dies in den USA ein echts Problem ist, haben sich Leute damit auseinandergesetzt und verschiedene Metriken entwickelt, nach denen man die Form eines Wahlgebiets untersuchen kann. Wir wollen hier nicht näher auf die Untersuchung des Phänomens Gerrymandering eingehen sondern uns mehr mit möglichen Auswirkungen auf die deutschen Wahlen beschäftigen. Es sei nur auf die sehr gute englische [englische Wikipediaseite](https://en.wikipedia.org/wiki/Gerrymandering) sowie diesen spannenden [Artikel](https://arxiv.org/abs/1709.01596) über republikanisches Gerrymandering in Wisconsion verwiesen.
 
 ## Gerrymandering in Deutschland
-In Deutschland gilt doch das Verhältniswahlrecht. Dadurch ist Gerrymandering hierzulande doch eher sinnlos oder? Die Antwort lautet natürlich: "nicht unbedingt". Ein spannender Fall ereignete sich bei der Neuaufteilung der Wahlbezirker der sogenannten neuen Bundesländer, Ostberlin um genau zu sein. Dort wurden die östlichen Wahlbezirke (Gebiete mit einer starken PDS/Die Linke Anhängerschaft) mit einigen Gebieten zusammengelegt, die vor dem Mauerfall zu Westberlin gehörten und damit nicht viel mit dieser Partei anfangen konnten. ![Wahlkreise und Ergebnisse 1998](https://github.com/NemoNessuno/BattleForBerlin/blob/master/wikiimages/1998.png) ![Wahlkreise und Ergebnisse 2002](https://github.com/NemoNessuno/BattleForBerlin/blob/master/wikiimages/2002.png) In der Bundestagswahl 2002 erhielt die PDS dann auch nur 2 Direktmandate und Berlin und da sie in dieser Wahl (anders als noch 1998) auch nur 4% der Zweitstimmen erhielt, fiel sie nicht mehr unter die sogenannte "Grundmandatsklausel", nach der eine Partei mit drei Direktmandaten auch Sitze nach ihrem Zweitstimmenergebnis erhält. Ihr entgingen somit 25 Sitze im Bundestag und damit der [Fraktionsstatus](https://de.wikipedia.org/wiki/Fraktion_(Bundestag)).
+In Deutschland gilt doch das Verhältniswahlrecht. Dadurch ist Gerrymandering hierzulande doch eher sinnlos oder? Die Antwort lautet natürlich: "nicht unbedingt". Ein spannender Fall ereignete sich bei der Neuaufteilung der Wahlbezirker der sogenannten neuen Bundesländer, Ostberlin um genau zu sein. Dort wurden die östlichen Wahlbezirke (Gebiete mit einer starken PDS/Die Linke Anhängerschaft) mit einigen Gebieten zusammengelegt, die vor dem Mauerfall zu Westberlin gehörten und damit nicht viel mit dieser Partei anfangen konnten. 
+![Wahlkreise und Ergebnisse 1998](https://github.com/NemoNessuno/BattleForBerlin/blob/master/wikiimages/1998.png)
+
+Wahlkreise und Ergebnisse 1998
+
+![Wahlkreise und Ergebnisse 2002](https://github.com/NemoNessuno/BattleForBerlin/blob/master/wikiimages/2002.png)
+Wahlkreise und Ergebnisse 2002
+
+In der Bundestagswahl 2002 erhielt die PDS dann auch nur 2 Direktmandate und Berlin und da sie in dieser Wahl (anders als noch 1998) auch nur 4% der Zweitstimmen erhielt, fiel sie nicht mehr unter die sogenannte "Grundmandatsklausel", nach der eine Partei mit drei Direktmandaten auch Sitze nach ihrem Zweitstimmenergebnis erhält. Ihr entgingen somit 25 Sitze im Bundestag und damit der [Fraktionsstatus](https://de.wikipedia.org/wiki/Fraktion_(Bundestag)).
 
 Ein weiterer interessanter Fall sind 
 
