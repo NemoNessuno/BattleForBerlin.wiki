@@ -52,3 +52,12 @@ The frontend picks them up and shows every half second the next step. (Usually o
 
 Literally everything that does not directly involve the map is implemented in a vue-ish way. 
 The [Vue-Router](https://router.vuejs.org/) decides which component to show and most buttons are just router links, allowing the user to switch to a new component.
+
+# Deployment setup
+
+Everything is running behind a an nginx acting as a reverse proxy.
+The frontend files (the output of `yarn build`) are directly placed in the webroot of the nginx.
+The nginx proxies requests to the backend and the candidates proxy. (Yes, we know, we have a reverse proxy behind a proxy reverse proxy and could have been solved better).
+Also, because we don't want everybody mess up with our server, where we show the project, we added some very basic authentication mechanism.
+For every request, the nginx asks that authorization app, if the client is allowed to access that resource.
+The authorization app knows just one user and asks for a password (might be extended with a real user management system, Flask-WTF perhaps?)
