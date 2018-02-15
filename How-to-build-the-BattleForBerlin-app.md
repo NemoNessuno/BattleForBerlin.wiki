@@ -20,3 +20,20 @@ We only concentration on the election held in 2017 so we will only give our step
      `shp2pgsql -s 25833 -W "latin1" RBS_OD_UWB.shp [tablename] | psql -h localhost -U postgres -d [db_name]`
      **Please note that you have to do this either in interactive mode or via docker exec if you run PostGIS in docker like we did**
   3. We also split up the shapes into what we call urn
+
+# Frontend
+
+The frontend uses Vuejs and is build with webpack.
+Webpack is a popular tool to build web applications. It comes with a development server, that automatically watches for file changes and informs the web browser about them. This makes it possible to edit styles and watch live how the Look-and-Feel of the website changes.
+The development server can be started with
+```bash
+cd frontend
+yarn dev # or nnpm run dev
+```
+
+It also comes with a minifier, that compresses the javascript and style files as much as possible.
+The build process can be simply called by
+```bash
+yarn build
+```
+
