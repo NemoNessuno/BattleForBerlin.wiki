@@ -2,9 +2,17 @@
 Auf dieser Seite wollen wir uns vor Allem mit den Möglichen Auswirkungen von Gerrmymandering bei den deutschen Bundestagswahlen auseinandersetzen. Ob und inwiefern es zur Manipulation von Wahlbereichsgrenzen kommt oder kommen kann soll nicht Gegenstand unserer Untersuchungen sein.
 
 ## Was ist Gerrymandering?
-Als Gerrymandering bezeichnet man den Vorgang einer politischen Gruppierung sich einen Vorteil bei einer Wahl durch die Veränderung der Grenzen von Wahlgebieten zu verschaffen. Am besten lässt sich das an den Senatswahlen in den USA beschreiben, aus der auch denen Begriff selbst stammt (ein Portmanteau aus dem Nachnamen, Garry, eines amerikanischen Senators, dem vorgeworfen wurde seine Bezirksgrenze absichtlich so gezogen zu haben um seine Wahl zu sichern und dem Wort mit dem die Form dieses Wahlbezirks beschrieben wurde, salamander).
+Als Gerrymandering bezeichnet man den Vorgang einer politischen Gruppierung sich einen Vorteil bei einer Wahl durch die Veränderung der Grenzen von Wahlgebieten zu verschaffen. Am besten lässt sich das an den Gouverneurswahlen in den USA beschreiben, aus denen auch der Begriff selbst stammt (ein Portmanteau aus dem Nachnamen, Gerry, eines amerikanischen Gouverneur, dem vorgeworfen wurde seine Bezirksgrenze absichtlich so gezogen zu haben um seine Wahl zu sichern und dem Wort mit dem die Form dieses Wahlbezirks beschrieben wurde, salamander).
 
 Angenommen mein Bezirk besteht aus 5 Wahlkreisen und ich muss 3 von diesen gewinnen um Senator zu werden, dann reicht es mir, wenn ich in diesen Wahlkreisen 50,1% der Stimmen auf mich vereine. Wenn ich nun Einfluss auf die Form dieser Wahlkreise nehmen kann, dann wähle ich die Grezen so, dass ich meine Gegner in den zwei Kreisen sammele und meine Anhänger in den verbliebenen drei. Je nach Größe dieser Wahlbezirke würden es reichen, dass nur drei Leute für mich Stimmen, obwohl das dann wohl doch ein wenig auffällig wäre.
+
+Die beiden Hauptstrategien sind daher:
+**Zerstreuung**
+* (Mischung der Wählerschaften) Wahlkreise werden so eingeteilt, daß die Opposition den Wahlkreis nicht gewinnen kann und die oppositionellen Stimmen verfallen,
+**Hochburgbildung**:
+* Ein Wahlkreis besteht fast ausschließlich aus Wählerschaft der Opposition. Die Partei erhält damit viele überschüssige, für den Wahlerfolg nicht mehr benötigte Stimmen.
+
+Da dies in den USA ein echts Problem ist, haben sich Leute damit auseinandergesetzt und verschiedene Metriken entwickelt, nach denen man die Form eines Wahlgebiets untersuchen kann. Wir wollen hier nicht näher auf die Untersuchung des Phänomens Gerrymandering eingehen sondern uns mehr mit möglichen Auswirkungen auf die deutschen Wahlen beschäftigen. Es sei nur auf die sehr gute englische [englische Wikipediaseite](https://en.wikipedia.org/wiki/Gerrymandering) sowie diesen spannenden  über republikanisches Gerrymandering in 
 
 ## Gerrymandering in Deutschland
 When the electoral districts in Germany were redrawn in 2000, the ruling center-left Social Democratic Party (SPD) was accused of gerrymandering to marginalise the left-wing PDS party. The SPD combined traditional PDS strongholds in eastern Berlin with new districts made up of more populous areas of western Berlin, where the PDS had very limited following.
