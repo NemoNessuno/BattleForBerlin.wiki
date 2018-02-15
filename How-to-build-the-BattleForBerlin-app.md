@@ -4,7 +4,7 @@ This page shall give any interested reader a rough overview on how we ended up w
 The setup of the BattleForBerlin app consists of (the usual) three parts of a database centered application:
   1. The database itself. In this case a [PostgreSQL](https://www.postgresql.org/) database with [PostGIS](http://postgis.net/) extensions. We put it into a [docker](https://hub.docker.com/r/mdillon/postgis/) container to be able to get rid of it later on without causing too much hassle.
   2. A server to access, process and store the data. We went with [Flask](http://flask.pocoo.org/) and [GeoAlchemy 2](https://geoalchemy-2.readthedocs.io/en/latest/) in Python 2.7 (yeh yeh we know... feel free to pull it up to Python 3.). Check the requirements.txt in the src directory for additional dependencies.
-  3. A reverse proxy located in `candidates_proxy`. Its purpose is to make the API of [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/) We extracted it into a dedicated app due to performance reasons. The main application uses a synchronous worker to avoid race conditions. The proxy uses a `gevent` worker instead.
+  3. A reverse proxy located in `candidates_proxy`. Its purpose is to make the API of [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/) available to the browser. We extracted it into a dedicated app due to performance reasons. The main application uses a synchronous worker to avoid race conditions. The proxy uses the faster `gevent` worker instead.
   4. A UserInterface. In this case [Vue.js](https://v1.vuejs.org/)
 
 ## Setup the database
